@@ -1,0 +1,428 @@
+[2026-01-02 01:40:38] --- NEXUS STARTUP ---
+[2026-01-02 01:40:38] Checking WebView2 installation in registry...
+[2026-01-02 01:40:38] WebView2 not found in standard registry locations.
+[2026-01-02 01:40:38] WebView2 check failed. Alerting user.
+[2026-01-02 01:40:38] ALERT: Composant Manquant - Le moteur WebView2 est manquant.
+
+Ce composant est nécessaire pour afficher l'interface du logiciel.
+Veuillez le télécharger et l'installer ici :
+
+https://developer.microsoft.com/en-us/microsoft-edge/webview2/#download-section
+[2026-01-02 01:40:39] Starting run_software. BASE_DIR: C:\laragon\www\nexus
+[2026-01-02 01:40:39] Thread: Starting uvicorn...
+[2026-01-02 01:40:39] Checking backend health at http://127.0.0.1:8020/api/transactions
+[2026-01-02 01:40:40] Backend is ready!
+[2026-01-02 01:40:40] Determined URL: http://127.0.0.1:8020 (Mode: PROD (Bundled))
+[2026-01-02 01:40:40] Creating webview window...
+[2026-01-02 01:40:40] Starting webview GUI (icon: True)...
+[2026-01-02 01:44:26] Webview process ended.
+[2026-01-02 01:44:59] --- NEXUS STARTUP ---
+[2026-01-02 01:44:59] Checking WebView2 installation in registry...
+[2026-01-02 01:44:59] WebView2 not found in standard registry locations.
+[2026-01-02 01:44:59] WebView2 check failed. Alerting user.
+[2026-01-02 01:44:59] ALERT: Composant Manquant - Le moteur WebView2 est manquant.
+
+Ce composant est nécessaire pour afficher l'interface du logiciel.
+Veuillez le télécharger et l'installer ici :
+
+https://developer.microsoft.com/en-us/microsoft-edge/webview2/#download-section
+[2026-01-02 01:45:00] Starting run_software. BASE_DIR: C:\laragon\www\nexus
+[2026-01-02 01:45:00] Thread: Starting uvicorn...
+[2026-01-02 01:45:00] Checking backend health at http://127.0.0.1:8020/api/transactions
+[2026-01-02 01:45:01] Backend is ready!
+[2026-01-02 01:45:01] Determined URL: http://127.0.0.1:8020 (Mode: PROD (Bundled))
+[2026-01-02 01:45:01] Creating webview window...
+[2026-01-02 01:45:01] Starting webview GUI (icon: True)...
+[2026-01-02 01:45:05] Webview process ended.
+[2026-01-02 01:45:18] --- NEXUS STARTUP ---
+[2026-01-02 01:45:18] Checking WebView2 installation in registry...
+[2026-01-02 01:45:18] WebView2 not found in standard registry locations.
+[2026-01-02 01:45:18] WebView2 check failed. Alerting user.
+[2026-01-02 01:45:18] ALERT: Composant Manquant - Le moteur WebView2 est manquant.
+
+Ce composant est nécessaire pour afficher l'interface du logiciel.
+Veuillez le télécharger et l'installer ici :
+
+https://developer.microsoft.com/en-us/microsoft-edge/webview2/#download-section
+[2026-01-02 01:45:20] Starting run_software. BASE_DIR: C:\laragon\www\nexus
+[2026-01-02 01:45:20] Checking backend health at http://127.0.0.1:8020/api/transactions
+[2026-01-02 01:45:20] Backend is ready!
+[2026-01-02 01:45:20] Determined URL: http://127.0.0.1:8020 (Mode: PROD (Bundled))
+[2026-01-02 01:45:20] Creating webview window...
+[2026-01-02 01:45:20] Starting webview GUI (icon: True)...
+[2026-01-02 01:47:10] Webview process ended.
+[2026-01-02 01:47:33] --- NEXUS STARTUP ---
+[2026-01-02 01:47:33] Checking WebView2 installation in registry...
+[2026-01-02 01:47:33] WebView2 not found in standard registry locations.
+[2026-01-02 01:47:33] WebView2 check failed. Alerting user.
+[2026-01-02 01:47:33] ALERT: Composant Manquant - Le moteur WebView2 est manquant.
+
+Ce composant est nécessaire pour afficher l'interface du logiciel.
+Veuillez le télécharger et l'installer ici :
+
+https://developer.microsoft.com/en-us/microsoft-edge/webview2/#download-section
+[2026-01-02 01:47:34] Starting run_software. BASE_DIR: C:\laragon\www\nexus
+[2026-01-02 01:47:34] Checking backend health at http://127.0.0.1:8020/api/transactions
+[2026-01-02 01:47:34] Thread: Starting uvicorn...
+[2026-01-02 01:47:35] Backend is ready!
+[2026-01-02 01:47:35] Determined URL: http://127.0.0.1:8020 (Mode: PROD (Bundled))
+[2026-01-02 01:47:35] Creating webview window...
+[2026-01-02 01:47:35] Starting webview GUI (icon: True)...
+[2026-01-02 01:55:56] Webview process ended.
+[2026-01-02 01:58:56] --- NEXUS STARTUP ---
+[2026-01-02 01:58:56] Checking WebView2 installation in registry...
+[2026-01-02 01:58:56] WebView2 not found in standard registry locations.
+[2026-01-02 01:58:56] WebView2 check failed. Alerting user.
+[2026-01-02 01:58:56] ALERT: Composant Manquant - Le moteur WebView2 est manquant.
+
+Ce composant est nécessaire pour afficher l'interface du logiciel.
+Veuillez le télécharger et l'installer ici :
+
+https://developer.microsoft.com/en-us/microsoft-edge/webview2/#download-section
+[2026-01-02 01:58:58] Starting run_software. BASE_DIR: C:\laragon\www\nexus
+[2026-01-02 01:58:58] Checking backend health at http://127.0.0.1:8020/api/transactions
+[2026-01-02 01:58:58] Thread: Starting uvicorn...
+[2026-01-02 01:58:59] Backend is ready!
+[2026-01-02 01:58:59] Determined URL: http://127.0.0.1:8020 (Mode: PROD (Bundled))
+[2026-01-02 01:58:59] Creating webview window...
+[2026-01-02 01:58:59] Starting webview GUI (icon: True)...
+[2026-01-02 02:06:41] Webview process ended.
+[2026-01-02 02:07:05] --- NEXUS STARTUP ---
+[2026-01-02 02:07:05] Checking WebView2 installation in registry...
+[2026-01-02 02:07:05] WebView2 not found in standard registry locations.
+[2026-01-02 02:07:05] WebView2 check failed. Alerting user.
+[2026-01-02 02:07:05] ALERT: Composant Manquant - Le moteur WebView2 est manquant.
+
+Ce composant est nécessaire pour afficher l'interface du logiciel.
+Veuillez le télécharger et l'installer ici :
+
+https://developer.microsoft.com/en-us/microsoft-edge/webview2/#download-section
+[2026-01-02 02:07:06] Starting run_software. BASE_DIR: C:\laragon\www\nexus
+[2026-01-02 02:07:06] Thread: Starting uvicorn...
+[2026-01-02 02:07:06] Checking backend health at http://127.0.0.1:8020/api/transactions
+[2026-01-02 02:07:06] Backend is ready!
+[2026-01-02 02:07:06] Determined URL: http://127.0.0.1:8020 (Mode: PROD (Bundled))
+[2026-01-02 02:07:06] Creating webview window...
+[2026-01-02 02:07:06] Starting webview GUI (icon: True)...
+[2026-01-02 02:11:23] Webview process ended.
+[2026-01-02 02:11:42] --- NEXUS STARTUP ---
+[2026-01-02 02:11:42] Checking WebView2 installation in registry...
+[2026-01-02 02:11:42] WebView2 not found in standard registry locations.
+[2026-01-02 02:11:42] WebView2 check failed. Alerting user.
+[2026-01-02 02:11:42] ALERT: Composant Manquant - Le moteur WebView2 est manquant.
+
+Ce composant est nécessaire pour afficher l'interface du logiciel.
+Veuillez le télécharger et l'installer ici :
+
+https://developer.microsoft.com/en-us/microsoft-edge/webview2/#download-section
+[2026-01-02 02:11:44] Starting run_software. BASE_DIR: C:\laragon\www\nexus
+[2026-01-02 02:11:44] Thread: Starting uvicorn...
+tp://127.0.0.1:8020/api/transactions
+[2026-01-02 02:11:45] Backend is ready!
+[2026-01-02 02:11:45] Determined URL: http://127.0.0.1:8020 (Mode: PROD (Bundled))
+[2026-01-02 02:11:45] Creating webview window...
+[2026-01-02 02:11:45] Starting webview GUI (icon: True)...
+[2026-01-02 02:11:55] Webview process ended.
+[2026-01-02 02:13:29] --- NEXUS STARTUP ---
+[2026-01-02 02:13:29] Checking WebView2 installation in registry...
+[2026-01-02 02:13:29] WebView2 not found in standard registry locations.
+[2026-01-02 02:13:29] WebView2 check failed. Alerting user.
+[2026-01-02 02:13:29] ALERT: Composant Manquant - Le moteur WebView2 est manquant.
+
+Ce composant est nécessaire pour afficher l'interface du logiciel.
+Veuillez le télécharger et l'installer ici :
+
+https://developer.microsoft.com/en-us/microsoft-edge/webview2/#download-section
+[2026-01-02 02:13:30] Starting run_software. BASE_DIR: C:\laragon\www\nexus
+[2026-01-02 02:13:30] Checking backend health at http://127.0.0.1:8020/api/transactions
+[2026-01-02 02:13:30] Thread: Starting uvicorn...
+[2026-01-02 02:13:31] Backend is ready!
+[2026-01-02 02:13:31] Determined URL: http://127.0.0.1:8020 (Mode: PROD (Bundled))
+[2026-01-02 02:13:31] Creating webview window...
+[2026-01-02 02:13:31] Starting webview GUI (icon: True)...
+[2026-01-02 02:17:32] Webview process ended.
+[2026-01-02 02:19:08] --- NEXUS STARTUP ---
+[2026-01-02 02:19:08] Checking WebView2 installation in registry...
+[2026-01-02 02:19:08] WebView2 not found in standard registry locations.
+[2026-01-02 02:19:08] WebView2 check failed. Alerting user.
+[2026-01-02 02:19:08] ALERT: Composant Manquant - Le moteur WebView2 est manquant.
+
+Ce composant est nécessaire pour afficher l'interface du logiciel.
+Veuillez le télécharger et l'installer ici :
+
+https://developer.microsoft.com/en-us/microsoft-edge/webview2/#download-section
+[2026-01-02 02:19:10] Starting run_software. BASE_DIR: C:\laragon\www\nexus
+[2026-01-02 02:19:10] Thread: Starting uvicorn...
+[2026-01-02 02:19:10] Checking backend health at http://127.0.0.1:8020/api/transactions
+[2026-01-02 02:19:10] Backend is ready!
+[2026-01-02 02:19:10] Determined URL: http://127.0.0.1:8020 (Mode: PROD (Bundled))
+[2026-01-02 02:19:10] Creating webview window...
+[2026-01-02 02:19:10] Starting webview GUI (icon: True)...
+[2026-01-02 02:25:56] Webview process ended.
+[2026-01-02 02:26:19] --- NEXUS STARTUP ---
+[2026-01-02 02:26:19] Checking WebView2 installation in registry...
+[2026-01-02 02:26:19] WebView2 not found in standard registry locations.
+[2026-01-02 02:26:19] WebView2 check failed. Alerting user.
+[2026-01-02 02:26:19] ALERT: Composant Manquant - Le moteur WebView2 est manquant.
+
+Ce composant est nécessaire pour afficher l'interface du logiciel.
+Veuillez le télécharger et l'installer ici :
+
+https://developer.microsoft.com/en-us/microsoft-edge/webview2/#download-section
+[2026-01-02 02:26:20] Starting run_software. BASE_DIR: C:\laragon\www\nexus
+[2026-01-02 02:26:20] Checking backend health at http://127.0.0.1:8020/api/transactions
+[2026-01-02 02:26:20] Thread: Starting uvicorn...
+[2026-01-02 02:26:21] Backend is ready!
+[2026-01-02 02:26:21] Determined URL: http://127.0.0.1:8020 (Mode: PROD (Bundled))
+[2026-01-02 02:26:21] Creating webview window...
+[2026-01-02 02:26:21] Starting webview GUI (icon: True)...
+[2026-01-02 02:30:25] Webview process ended.
+[2026-01-02 02:32:07] --- NEXUS STARTUP ---
+[2026-01-02 02:32:07] Checking WebView2 installation in registry...
+[2026-01-02 02:32:07] WebView2 not found in standard registry locations.
+[2026-01-02 02:32:07] WebView2 check failed. Alerting user.
+[2026-01-02 02:32:07] ALERT: Composant Manquant - Le moteur WebView2 est manquant.
+
+Ce composant est nécessaire pour afficher l'interface du logiciel.
+Veuillez le télécharger et l'installer ici :
+
+https://developer.microsoft.com/en-us/microsoft-edge/webview2/#download-section
+[2026-01-02 02:32:08] Starting run_software. BASE_DIR: C:\laragon\www\nexus
+[2026-01-02 02:32:08] Thread: Starting uvicorn...
+[2026-01-02 02:32:08] Checking backend health at http://127.0.0.1:8020/api/transactions
+[2026-01-02 02:32:08] Backend is ready!
+[2026-01-02 02:32:08] Determined URL: http://127.0.0.1:8020 (Mode: PROD (Bundled))
+[2026-01-02 02:32:08] Creating webview window...
+[2026-01-02 02:32:08] Starting webview GUI (icon: True)...
+[2026-01-02 02:34:55] Webview process ended.
+[2026-01-02 02:35:21] --- NEXUS STARTUP ---
+[2026-01-02 02:35:21] Checking WebView2 installation in registry...
+[2026-01-02 02:35:21] WebView2 not found in standard registry locations.
+[2026-01-02 02:35:21] WebView2 check failed. Alerting user.
+[2026-01-02 02:35:21] ALERT: Composant Manquant - Le moteur WebView2 est manquant.
+
+Ce composant est nécessaire pour afficher l'interface du logiciel.
+Veuillez le télécharger et l'installer ici :
+
+https://developer.microsoft.com/en-us/microsoft-edge/webview2/#download-section
+[2026-01-02 02:35:23] Starting run_software. BASE_DIR: C:\laragon\www\nexus
+[2026-01-02 02:35:23] Checking backend health at http://127.0.0.1:8020/api/transactions
+[2026-01-02 02:35:23] Thread: Starting uvicorn...
+[2026-01-02 02:35:24] Backend is ready!
+[2026-01-02 02:35:24] Determined URL: http://127.0.0.1:8020 (Mode: PROD (Bundled))
+[2026-01-02 02:35:24] Creating webview window...
+[2026-01-02 02:35:24] Starting webview GUI (icon: True)...
+[2026-01-02 02:35:58] Webview process ended.
+[2026-01-27 20:43:59] --- NEXUS STARTUP ---
+[2026-01-27 20:43:59] Checking WebView2 installation in registry...
+[2026-01-27 20:43:59] WebView2 not found in standard registry locations.
+[2026-01-27 20:43:59] WebView2 check failed. Alerting user.
+[2026-01-27 20:43:59] ALERT: Composant Manquant - Le moteur WebView2 est manquant.
+
+Ce composant est nécessaire pour afficher l'interface du logiciel.
+Veuillez le télécharger et l'installer ici :
+
+https://developer.microsoft.com/en-us/microsoft-edge/webview2/#download-section
+[2026-01-27 20:44:03] Starting run_software. BASE_DIR: C:\laragon\www\nexus
+[2026-01-27 20:44:03] Thread: Starting uvicorn...
+tp://127.0.0.1:8020/api/transactions
+[2026-01-27 20:44:03] Backend is ready!
+[2026-01-27 20:44:03] Determined URL: http://127.0.0.1:8020 (Mode: PROD (Bundled))
+[2026-01-27 20:44:03] Creating webview window...
+[2026-01-27 20:44:03] Starting webview GUI (icon: True)...
+[2026-01-27 20:49:47] --- NEXUS STARTUP ---
+[2026-01-27 20:49:47] Checking WebView2 installation in registry...
+[2026-01-27 20:49:47] WebView2 not found in standard registry locations.
+[2026-01-27 20:49:47] WebView2 check failed. Alerting user.
+[2026-01-27 20:49:47] ALERT: Composant Manquant - Le moteur WebView2 est manquant.
+
+Ce composant est nécessaire pour afficher l'interface du logiciel.
+Veuillez le télécharger et l'installer ici :
+
+https://developer.microsoft.com/en-us/microsoft-edge/webview2/#download-section
+[2026-01-27 20:49:49] Starting run_software. BASE_DIR: C:\laragon\www\nexus
+[2026-01-27 20:49:49] Checking backend health at http://127.0.0.1:8020/api/transactions
+[2026-01-27 20:49:49] Thread: Starting uvicorn...
+[2026-01-27 20:49:49] Backend is ready!
+[2026-01-27 20:49:49] Determined URL: http://127.0.0.1:8020 (Mode: PROD (Bundled))
+[2026-01-27 20:49:49] Creating webview window...
+[2026-01-27 20:49:49] Starting webview GUI (icon: True)...
+[2026-01-27 20:56:03] --- NEXUS STARTUP ---
+[2026-01-27 20:56:03] Checking WebView2 installation in registry...
+[2026-01-27 20:56:03] WebView2 not found in standard registry locations.
+[2026-01-27 20:56:03] WebView2 check failed. Alerting user.
+[2026-01-27 20:56:03] ALERT: Composant Manquant - Le moteur WebView2 est manquant.
+
+Ce composant est nécessaire pour afficher l'interface du logiciel.
+Veuillez le télécharger et l'installer ici :
+
+https://developer.microsoft.com/en-us/microsoft-edge/webview2/#download-section
+[2026-01-27 20:56:05] Starting run_software. BASE_DIR: C:\laragon\www\nexus
+[2026-01-27 20:56:05] Checking backend health at http://127.0.0.1:8020/api/transactions
+[2026-01-27 20:56:05] Thread: Starting uvicorn...
+[2026-01-27 20:56:05] Backend is ready!
+[2026-01-27 20:56:05] Determined URL: http://127.0.0.1:8020 (Mode: PROD (Bundled))
+[2026-01-27 20:56:05] Creating webview window...
+[2026-01-27 20:56:05] Starting webview GUI (icon: True)...
+[2026-01-27 20:56:38] Webview process ended.
+[2026-01-27 21:01:02] --- NEXUS STARTUP ---
+[2026-01-27 21:01:02] Checking WebView2 installation in registry...
+[2026-01-27 21:01:02] WebView2 not found in standard registry locations.
+[2026-01-27 21:01:02] WebView2 check failed. Alerting user.
+[2026-01-27 21:01:02] ALERT: Composant Manquant - Le moteur WebView2 est manquant.
+
+Ce composant est nécessaire pour afficher l'interface du logiciel.
+Veuillez le télécharger et l'installer ici :
+
+https://developer.microsoft.com/en-us/microsoft-edge/webview2/#download-section
+[2026-01-27 21:01:04] Starting run_software. BASE_DIR: C:\laragon\www\nexus
+[2026-01-27 21:01:04] Checking backend health at http://127.0.0.1:8020/api/transactions
+[2026-01-27 21:01:04] Thread: Starting uvicorn...
+[2026-01-27 21:01:04] Backend is ready!
+[2026-01-27 21:01:04] Determined URL: http://127.0.0.1:8020 (Mode: PROD (Bundled))
+[2026-01-27 21:01:04] Creating webview window...
+[2026-01-27 21:01:04] Starting webview GUI (icon: True)...
+[2026-01-27 21:01:17] Webview process ended.
+[2026-01-27 21:06:36] --- NEXUS STARTUP ---
+[2026-01-27 21:06:36] Checking WebView2 installation in registry...
+[2026-01-27 21:06:36] WebView2 not found in standard registry locations.
+[2026-01-27 21:06:36] WebView2 check failed. Alerting user.
+[2026-01-27 21:06:36] ALERT: Composant Manquant - Le moteur WebView2 est manquant.
+
+Ce composant est nécessaire pour afficher l'interface du logiciel.
+Veuillez le télécharger et l'installer ici :
+
+https://developer.microsoft.com/en-us/microsoft-edge/webview2/#download-section
+[2026-01-27 21:06:37] Starting run_software. BASE_DIR: C:\laragon\www\nexus
+[2026-01-27 21:06:37] Checking backend health at http://127.0.0.1:8020/api/transactions
+[2026-01-27 21:06:37] Backend is ready!
+[2026-01-27 21:06:37] Determined URL: http://127.0.0.1:8020 (Mode: PROD (Bundled))
+[2026-01-27 21:06:37] Creating webview window...
+[2026-01-27 21:06:37] Starting webview GUI (icon: True)...
+[2026-01-27 21:06:46] Webview process ended.
+[2026-01-27 21:08:02] Webview process ended.
+[2026-01-27 21:09:38] --- NEXUS STARTUP ---
+[2026-01-27 21:09:38] Checking WebView2 installation in registry...
+[2026-01-27 21:09:38] WebView2 not found in standard registry locations.
+[2026-01-27 21:09:38] WebView2 check failed. Alerting user.
+[2026-01-27 21:09:38] ALERT: Composant Manquant - Le moteur WebView2 est manquant.
+
+Ce composant est nécessaire pour afficher l'interface du logiciel.
+Veuillez le télécharger et l'installer ici :
+
+https://developer.microsoft.com/en-us/microsoft-edge/webview2/#download-section
+[2026-01-27 21:09:40] Starting run_software. BASE_DIR: c:\laragon\www\nexus
+[2026-01-27 21:09:40] Checking backend health at http://127.0.0.1:8020/api/transactions
+[2026-01-27 21:09:40] Thread: Starting uvicorn...
+[2026-01-27 21:09:41] Backend is ready!
+[2026-01-27 21:09:41] Determined URL: http://127.0.0.1:8020 (Mode: PROD (Bundled))
+[2026-01-27 21:09:41] Creating webview window...
+[2026-01-27 21:09:41] Starting webview GUI (icon: True)...
+[2026-01-27 21:10:51] Webview process ended.
+[2026-01-28 00:09:29] --- NEXUS STARTUP ---
+[2026-01-28 00:09:29] Checking WebView2 installation in registry...
+[2026-01-28 00:09:29] WebView2 not found in standard registry locations.
+[2026-01-28 00:09:29] WebView2 check failed. Alerting user.
+[2026-01-28 00:09:29] ALERT: Composant Manquant - Le moteur WebView2 est manquant.
+
+Ce composant est nécessaire pour afficher l'interface du logiciel.
+Veuillez le télécharger et l'installer ici :
+
+https://developer.microsoft.com/en-us/microsoft-edge/webview2/#download-section
+[2026-01-28 00:09:30] Starting run_software. BASE_DIR: c:\laragon\www\nexus
+[2026-01-28 00:09:30] Thread: Starting uvicorn...
+tp://127.0.0.1:8020/api/transactions
+[2026-01-28 00:09:31] Backend is ready!
+[2026-01-28 00:09:31] Determined URL: http://127.0.0.1:8020 (Mode: PROD (Bundled))
+[2026-01-28 00:09:31] Creating webview window...
+[2026-01-28 00:09:31] Starting webview GUI (icon: True)...
+[2026-01-28 00:09:42] Webview process ended.
+[2026-01-28 20:32:52] --- NEXUS STARTUP ---
+[2026-01-28 20:32:52] Checking WebView2 installation in registry...
+[2026-01-28 20:32:52] WebView2 not found in standard registry locations.
+[2026-01-28 20:32:52] WebView2 check failed. Alerting user.
+[2026-01-28 20:32:52] ALERT: Composant Manquant - Le moteur WebView2 est manquant.
+
+Ce composant est nécessaire pour afficher l'interface du logiciel.
+Veuillez le télécharger et l'installer ici :
+
+https://developer.microsoft.com/en-us/microsoft-edge/webview2/#download-section
+[2026-01-28 20:32:54] Starting run_software. BASE_DIR: C:\laragon\www\nexus
+[2026-01-28 20:32:54] Checking backend health at http://127.0.0.1:8020/api/transactions
+[2026-01-28 20:32:54] Thread: Starting uvicorn...
+[2026-01-28 20:32:55] Backend is ready!
+[2026-01-28 20:32:55] Determined URL: http://127.0.0.1:8020 (Mode: PROD (Bundled))
+[2026-01-28 20:32:55] Creating webview window...
+[2026-01-28 20:32:55] Starting webview GUI (icon: True)...
+[2026-01-28 20:33:19] Webview process ended.
+[2026-01-28 20:38:58] --- NEXUS STARTUP ---
+[2026-01-28 20:38:58] Checking WebView2 installation in registry...
+[2026-01-28 20:38:58] WebView2 not found in standard registry locations.
+[2026-01-28 20:38:58] WebView2 check failed. Alerting user.
+[2026-01-28 20:38:58] ALERT: Composant Manquant - Le moteur WebView2 est manquant.
+
+Ce composant est nécessaire pour afficher l'interface du logiciel.
+Veuillez le télécharger et l'installer ici :
+
+https://developer.microsoft.com/en-us/microsoft-edge/webview2/#download-section
+[2026-01-28 20:39:00] Starting run_software. BASE_DIR: C:\laragon\www\nexus
+[2026-01-28 20:39:00] Checking backend health at http://127.0.0.1:8020/api/transactions
+[2026-01-28 20:39:00] Thread: Starting uvicorn...
+[2026-01-28 20:39:01] Backend is ready!
+[2026-01-28 20:39:01] Determined URL: http://127.0.0.1:8020 (Mode: PROD (Bundled))
+[2026-01-28 20:39:01] Creating webview window...
+[2026-01-28 20:39:01] Starting webview GUI (icon: True)...
+[2026-01-28 20:39:07] Webview process ended.
+[2026-01-28 20:53:57] --- NEXUS STARTUP ---
+[2026-01-28 20:53:57] Checking WebView2 installation in registry...
+[2026-01-28 20:53:57] WebView2 not found in standard registry locations.
+[2026-01-28 20:53:57] WebView2 check failed. Alerting user.
+[2026-01-28 20:53:57] ALERT: Composant Manquant - Le moteur WebView2 est manquant.
+
+Ce composant est nécessaire pour afficher l'interface du logiciel.
+Veuillez le télécharger et l'installer ici :
+
+https://developer.microsoft.com/en-us/microsoft-edge/webview2/#download-section
+[2026-01-28 20:53:59] Starting run_software. BASE_DIR: C:\laragon\www\nexus
+[2026-01-28 20:53:59] Checking backend health at http://127.0.0.1:8020/api/transactions
+[2026-01-28 20:54:00] Backend is ready!
+[2026-01-28 20:54:00] Determined URL: http://127.0.0.1:8020 (Mode: PROD (Bundled))
+[2026-01-28 20:54:00] Creating webview window...
+[2026-01-28 20:54:00] Starting webview GUI (icon: True)...
+[2026-01-28 20:57:42] Webview process ended.
+[2026-01-28 20:59:12] --- NEXUS STARTUP ---
+[2026-01-28 20:59:12] Checking WebView2 installation in registry...
+[2026-01-28 20:59:12] WebView2 not found in standard registry locations.
+[2026-01-28 20:59:12] WebView2 check failed. Alerting user.
+[2026-01-28 20:59:12] ALERT: Composant Manquant - Le moteur WebView2 est manquant.
+
+Ce composant est nécessaire pour afficher l'interface du logiciel.
+Veuillez le télécharger et l'installer ici :
+
+https://developer.microsoft.com/en-us/microsoft-edge/webview2/#download-section
+[2026-01-28 20:59:14] Starting run_software. BASE_DIR: C:\laragon\www\nexus
+[2026-01-28 20:59:14] Checking backend health at http://127.0.0.1:8020/api/transactions
+[2026-01-28 20:59:14] Thread: Starting uvicorn...
+[2026-01-28 20:59:15] Backend is ready!
+[2026-01-28 20:59:15] Determined URL: http://127.0.0.1:8020 (Mode: PROD (Bundled))
+[2026-01-28 20:59:15] Creating webview window...
+[2026-01-28 20:59:15] Starting webview GUI (icon: True)...
+[2026-01-28 21:00:22] Webview process ended.
+[2026-02-12 22:21:08] --- NEXUS STARTUP ---
+[2026-02-12 22:21:08] Checking WebView2 installation in registry...
+[2026-02-12 22:21:08] WebView2 not found in standard registry locations.
+[2026-02-12 22:21:08] WebView2 check failed. Alerting user.
+[2026-02-12 22:21:08] ALERT: Composant Manquant - Le moteur WebView2 est manquant.
+
+Ce composant est nécessaire pour afficher l'interface du logiciel.
+Veuillez le télécharger et l'installer ici :
+
+https://developer.microsoft.com/en-us/microsoft-edge/webview2/#download-section
+[2026-02-12 22:21:10] Starting run_software. BASE_DIR: C:\laragon\www\nexus
+[2026-02-12 22:21:10] Checking backend health at http://127.0.0.1:8020/api/transactions
+[2026-02-12 22:21:10] Thread: Starting uvicorn...
+[2026-02-12 22:21:12] Backend is ready!
+[2026-02-12 22:21:12] Determined URL: http://127.0.0.1:8020 (Mode: PROD (Bundled))
+[2026-02-12 22:21:12] Creating webview window...
+[2026-02-12 22:21:12] Starting webview GUI (icon: True)...
+[2026-02-12 22:35:48] Webview process ended.

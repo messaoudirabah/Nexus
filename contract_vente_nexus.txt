@@ -1,0 +1,41 @@
+CONTRAT DE VENTE ET DE LICENCE - NEXUS ENTERPRISE
+__________________________________________________________________________
+
+ENTRE :
+
+1. LE FOURNISSEUR : NexGen MB Team
+   Représenté par : [Votre Nom]
+   Contact : [Votre Contact]
+
+ET
+
+2. LE CLIENT : __________________________________________________________
+
+ARTICLE 1 : OBJET - NEXUS SYSTEM
+Le présent contrat concerne la licence du logiciel "NEXUS", une plateforme centrale de gestion et de lancement d'applications d'entreprise.
+
+ARTICLE 2 : FONCTIONNALITÉS CLÉS
+- **Dashboard Centralisé** : Vue unifiée de tous les modules de l'entreprise.
+- **Sécurité Unifiée (SSO)** : Gestion des utilisateurs et authentification unique pour tous les sous-systèmes.
+- **Analytics & Monitoring** : Surveillance de l'état des systèmes connectés.
+- **lanceur d'Applications** : Intégration fluide avec les modules tiers (Caisse, Stock, RH).
+- **Interface Futuriste** : Design "Glassmorphism" haut de gamme et animations fluides (GSAP).
+
+ARTICLE 3 : PRIX ET PAIEMENT
+Prix de la licence "NEXUS Core" : 80,000 DA (Dinars Algériens).
+
+Options recommandées :
+- Pack "Integration" (Connexion avec 1-3 apps tierces) : +20,000 DA
+
+
+ARTICLE 4 : DROITS D'USAGE
+Le Client dispose d'une licence pour installer NEXUS sur le serveur central de l'entreprise et un nombre illimité de postes clients connectés au même réseau local.
+
+ARTICLE 5 : GARANTIE
+Garantie de stabilité et de compatibilité : 12 mois.
+Support technique prioritaire inclus durant la période de garantie.
+
+Fait à ___________________, le _______________
+
+LE FOURNISSEUR                                          LE CLIENT
+NexGen MB Team

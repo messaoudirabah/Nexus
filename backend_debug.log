@@ -1,0 +1,100 @@
+2025-12-29 01:17:12,744 - INFO - Starting Nexus Finance API on http://127.0.0.1:8005
+2025-12-29 01:19:16,514 - INFO - Starting Nexus Finance API on http://127.0.0.1:8005
+2025-12-29 01:19:16,516 - ERROR - FATAL ERROR during startup: Unable to configure handler 'access'
+2025-12-29 01:19:16,562 - ERROR - Traceback (most recent call last):
+  File "C:\Users\pc cam\AppData\Local\Programs\Python\Python38\lib\logging\config.py", line 744, in configure_handler
+    result = factory(**kwargs)
+TypeError: __init__() got an unexpected keyword argument 'stream'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\pc cam\AppData\Local\Programs\Python\Python38\lib\logging\config.py", line 563, in configure
+    handler = self.configure_handler(handlers[name])
+  File "C:\Users\pc cam\AppData\Local\Programs\Python\Python38\lib\logging\config.py", line 753, in configure_handler
+    result = factory(**kwargs)
+TypeError: __init__() got an unexpected keyword argument 'strm'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "backend/main.py", line 120, in <module>
+    uvicorn.run(app, host="127.0.0.1", port=8005, log_level="info")
+  File "C:\Users\pc cam\AppData\Local\Programs\Python\Python38\lib\site-packages\uvicorn\main.py", line 516, in run
+    config = Config(
+  File "C:\Users\pc cam\AppData\Local\Programs\Python\Python38\lib\site-packages\uvicorn\config.py", line 273, in __init__
+    self.configure_logging()
+  File "C:\Users\pc cam\AppData\Local\Programs\Python\Python38\lib\site-packages\uvicorn\config.py", line 365, in configure_logging
+    logging.config.dictConfig(self.log_config)
+  File "C:\Users\pc cam\AppData\Local\Programs\Python\Python38\lib\logging\config.py", line 808, in dictConfig
+    dictConfigClass(config).configure()
+  File "C:\Users\pc cam\AppData\Local\Programs\Python\Python38\lib\logging\config.py", line 570, in configure
+    raise ValueError('Unable to configure handler '
+ValueError: Unable to configure handler 'access'
+
+2025-12-29 01:20:01,254 - INFO - Starting Nexus Finance API on http://127.0.0.1:8005
+2025-12-29 01:20:01,254 - ERROR - FATAL ERROR during startup: Unable to configure handler 'access'
+2025-12-29 01:20:01,254 - ERROR - Traceback (most recent call last):
+  File "C:\Users\pc cam\AppData\Local\Programs\Python\Python38\lib\logging\config.py", line 744, in configure_handler
+    result = factory(**kwargs)
+TypeError: __init__() got an unexpected keyword argument 'stream'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\pc cam\AppData\Local\Programs\Python\Python38\lib\logging\config.py", line 563, in configure
+    handler = self.configure_handler(handlers[name])
+  File "C:\Users\pc cam\AppData\Local\Programs\Python\Python38\lib\logging\config.py", line 753, in configure_handler
+    result = factory(**kwargs)
+TypeError: __init__() got an unexpected keyword argument 'strm'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "backend/main.py", line 120, in <module>
+    uvicorn.run(app, host="127.0.0.1", port=8005, log_level="info")
+  File "C:\Users\pc cam\AppData\Local\Programs\Python\Python38\lib\site-packages\uvicorn\main.py", line 516, in run
+    config = Config(
+  File "C:\Users\pc cam\AppData\Local\Programs\Python\Python38\lib\site-packages\uvicorn\config.py", line 273, in __init__
+    self.configure_logging()
+  File "C:\Users\pc cam\AppData\Local\Programs\Python\Python38\lib\site-packages\uvicorn\config.py", line 365, in configure_logging
+    logging.config.dictConfig(self.log_config)
+  File "C:\Users\pc cam\AppData\Local\Programs\Python\Python38\lib\logging\config.py", line 808, in dictConfig
+    dictConfigClass(config).configure()
+  File "C:\Users\pc cam\AppData\Local\Programs\Python\Python38\lib\logging\config.py", line 570, in configure
+    raise ValueError('Unable to configure handler '
+ValueError: Unable to configure handler 'access'
+
+2025-12-29 01:20:11,862 - INFO - Starting Nexus Finance API on http://127.0.0.1:8005
+2025-12-29 01:20:11,862 - ERROR - FATAL ERROR during startup: Unable to configure handler 'access'
+2025-12-29 01:20:11,862 - ERROR - Traceback (most recent call last):
+  File "C:\Users\pc cam\AppData\Local\Programs\Python\Python38\lib\logging\config.py", line 744, in configure_handler
+    result = factory(**kwargs)
+TypeError: __init__() got an unexpected keyword argument 'stream'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\pc cam\AppData\Local\Programs\Python\Python38\lib\logging\config.py", line 563, in configure
+    handler = self.configure_handler(handlers[name])
+  File "C:\Users\pc cam\AppData\Local\Programs\Python\Python38\lib\logging\config.py", line 753, in configure_handler
+    result = factory(**kwargs)
+TypeError: __init__() got an unexpected keyword argument 'strm'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "backend/main.py", line 120, in <module>
+    uvicorn.run(app, host="127.0.0.1", port=8005, log_level="info")
+  File "C:\Users\pc cam\AppData\Local\Programs\Python\Python38\lib\site-packages\uvicorn\main.py", line 516, in run
+    config = Config(
+  File "C:\Users\pc cam\AppData\Local\Programs\Python\Python38\lib\site-packages\uvicorn\config.py", line 273, in __init__
+    self.configure_logging()
+  File "C:\Users\pc cam\AppData\Local\Programs\Python\Python38\lib\site-packages\uvicorn\config.py", line 365, in configure_logging
+    logging.config.dictConfig(self.log_config)
+  File "C:\Users\pc cam\AppData\Local\Programs\Python\Python38\lib\logging\config.py", line 808, in dictConfig
+    dictConfigClass(config).configure()
+  File "C:\Users\pc cam\AppData\Local\Programs\Python\Python38\lib\logging\config.py", line 570, in configure
+    raise ValueError('Unable to configure handler '
+ValueError: Unable to configure handler 'access'
+

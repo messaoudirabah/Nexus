@@ -1,0 +1,24 @@
+FATAL ERROR: Unable to configure handler 'access'
+Traceback (most recent call last):
+  File "C:\Users\pc cam\AppData\Local\Programs\Python\Python38\lib\logging\config.py", line 563, in configure
+    handler = self.configure_handler(handlers[name])
+  File "C:\Users\pc cam\AppData\Local\Programs\Python\Python38\lib\logging\config.py", line 744, in configure_handler
+    result = factory(**kwargs)
+TypeError: __init__() got an unexpected keyword argument 'strm'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "backend/main.py", line 213, in <module>
+    uvicorn.run(app, host="127.0.0.1", port=8005, log_config=log_config)
+  File "C:\Users\pc cam\AppData\Local\Programs\Python\Python38\lib\site-packages\uvicorn\main.py", line 516, in run
+    config = Config(
+  File "C:\Users\pc cam\AppData\Local\Programs\Python\Python38\lib\site-packages\uvicorn\config.py", line 273, in __init__
+    self.configure_logging()
+  File "C:\Users\pc cam\AppData\Local\Programs\Python\Python38\lib\site-packages\uvicorn\config.py", line 365, in configure_logging
+    logging.config.dictConfig(self.log_config)
+  File "C:\Users\pc cam\AppData\Local\Programs\Python\Python38\lib\logging\config.py", line 808, in dictConfig
+    dictConfigClass(config).configure()
+  File "C:\Users\pc cam\AppData\Local\Programs\Python\Python38\lib\logging\config.py", line 570, in configure
+    raise ValueError('Unable to configure handler '
+ValueError: Unable to configure handler 'access'
